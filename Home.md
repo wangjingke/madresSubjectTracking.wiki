@@ -1,6 +1,6 @@
 ### Here are some notes and instructions on using this little gadget to track subjects in the MADRES study.
 
-For definition on the due date and trimester window definition, click [here](https://github.com/wangjingke/madresSubjectTracking/wiki/Due-Date-and-Trimester-Window-Definition)
+For definition on the due date and trimester windows, click [here](https://github.com/wangjingke/madresSubjectTracking/wiki/Due-Date-and-Trimester-Window-Definition)
 
 For procedures of exporting data from the RedCap, click [here](https://github.com/wangjingke/madresSubjectTracking/wiki/RedCap)
 
